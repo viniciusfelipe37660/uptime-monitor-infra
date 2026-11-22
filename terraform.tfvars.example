@@ -1,0 +1,16 @@
+# Copy to terraform.tfvars and fill in real values.
+# NEVER commit terraform.tfvars — it's already gitignored.
+#
+# Better yet, don't put secrets in a file at all: export them as
+# TF_VAR_<name> environment variables (see README) so they never
+# touch disk outside of Terraform's own state.
+
+vercel_api_token = "..."
+render_api_key   = "..."
+render_owner_id  = "..."
+neon_api_key     = "..."
+
+project_name = "uptime-monitor"
+
+github_repo_frontend = "seu-usuario/uptime-monitor-frontend"
+github_repo_backend  = "seu-usuario/uptime-monitor-backend"

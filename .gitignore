@@ -1,0 +1,17 @@
+# Terraform state contains secrets in plaintext — never commit it.
+# Use a remote backend (see versions.tf) for anything beyond solo/local use.
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+crash.*.log
+
+# Real variable values — only the .example file is committed.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
