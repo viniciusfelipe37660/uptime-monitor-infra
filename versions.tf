@@ -6,10 +6,6 @@ terraform {
       source  = "vercel/vercel"
       version = "~> 2.0"
     }
-    render = {
-      source  = "render-oss/render"
-      version = "~> 1.5"
-    }
     neon = {
       source  = "kislerdm/neon"
       version = "~> 0.8"
