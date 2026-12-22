@@ -38,10 +38,10 @@ Se preferir um arquivo (mais prático pra iterar), copie `terraform.tfvars.examp
 2. **Render**: crie o web service manualmente (New → Web Service → conecte o repo do backend → Runtime: Docker). Nas variáveis de ambiente, use:
    - `DATABASE_URL` = `terraform output -raw database_connection_uri`
    - `JWT_SECRET` = `terraform output -raw jwt_secret`
-   - `JWT_EXPIRES_IN` = `15m`
+   - `JWT_EXPIRES_IN` = `7d`
    - `NODE_ENV` = `production`
    - `CORS_ORIGIN` = URL real do frontend (passo 1)
-3. Depois que o Render atribuir a URL do backend, volte na Vercel e configure `NEXT_PUBLIC_API_URL` apontando pra ela.
+3. Depois que o Render atribuir a URL do backend, volte na Vercel e configure `BACKEND_URL` apontando pra ela.
 
 ## Segurança
 
